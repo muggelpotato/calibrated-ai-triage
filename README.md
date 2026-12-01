@@ -2,7 +2,7 @@
 
 Code and results of my paper for one of my courses. It uses the template of the MM Science Journal but is neither published nor peer-reviewed
 
-**[Paper](paper/calibrated-ai-triage.pdf) · [Slides](slides/calibrated-ai-triage-slides.pdf)**
+**[Paper](paper/calibrated-ai-triage.pdf) · [Slides](slides/calibrated-ai-triage-slides.pdf) · [Slides with animations](slides/calibrated-ai-triage-slides.pptx)**
 
 ![Inspection station with three actions: accept, refer to inspector, reject](results/figures/fig1_station.png)
 
