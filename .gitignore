@@ -1,0 +1,12 @@
+# Data sets are not redistributed
+/data/
+
+# Logits of retrained networks
+/results/retrained/
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/

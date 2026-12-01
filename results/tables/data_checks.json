@@ -1,0 +1,20 @@
+{
+  "ksdd2": {
+    "train": {
+      "images": 2331,
+      "defective": 246
+    },
+    "test": {
+      "images": 1004,
+      "defective": 110
+    },
+    "exact_duplicates_across_splits": 0
+  },
+  "casting": {
+    "images": 1300,
+    "defective": 781,
+    "exact_duplicates": 0,
+    "groups": 1261,
+    "images_in_shared_groups": 76
+  }
+}

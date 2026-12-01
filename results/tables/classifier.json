@@ -1,0 +1,68 @@
+{
+  "ksdd2": {
+    "validation": [
+      {
+        "images": 467,
+        "defective": 49,
+        "defective_pct": 10.49250535
+      }
+    ],
+    "test": {
+      "images": 1004,
+      "defective": 110
+    },
+    "average_precision_pct": {
+      "point": 96.22100403,
+      "ci": {
+        "low": 93.59915842,
+        "high": 98.47295208
+      }
+    },
+    "expected_calibration_error": 0.01368456202,
+    "highest_accepted_probability": 0.004691584779,
+    "lowest_rejected_probability": 0.06745081799
+  },
+  "casting": {
+    "validation": [
+      {
+        "images": 174,
+        "defective": 105,
+        "defective_pct": 60.34482759
+      },
+      {
+        "images": 174,
+        "defective": 105,
+        "defective_pct": 60.34482759
+      },
+      {
+        "images": 174,
+        "defective": 105,
+        "defective_pct": 60.34482759
+      },
+      {
+        "images": 174,
+        "defective": 104,
+        "defective_pct": 59.77011494
+      },
+      {
+        "images": 174,
+        "defective": 105,
+        "defective_pct": 60.34482759
+      }
+    ],
+    "test": {
+      "images": 1300,
+      "defective": 781
+    },
+    "average_precision_pct": {
+      "point": 99.99886258,
+      "ci": {
+        "low": 99.99514383,
+        "high": 100.0
+      }
+    },
+    "expected_calibration_error": 0.000770207863,
+    "highest_accepted_probability": 2.216826825e-05,
+    "lowest_rejected_probability": 0.9542044035
+  }
+}

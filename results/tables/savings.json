@@ -1,0 +1,169 @@
+{
+  "samples": 1000,
+  "comparisons": {
+    "0.01": {
+      "triage_vs_manual_inspection_pct": {
+        "point": 84.2578776,
+        "ci": {
+          "low": 75.49274631,
+          "high": 91.5887804
+        }
+      },
+      "triage_vs_ai_only_pct": {
+        "point": 5.20808372,
+        "ci": {
+          "low": -9.674473379,
+          "high": 20.031454
+        }
+      },
+      "triage_vs_ai_only_at_accept_threshold_pct": {
+        "point": 15.17798876,
+        "ci": {
+          "low": -2.049060229,
+          "high": 28.52495943
+        }
+      },
+      "triage_no_harder_parts_vs_ai_only_at_accept_threshold_pct": {
+        "point": 16.24065099,
+        "ci": {
+          "low": -0.02468512617,
+          "high": 28.94925857
+        }
+      },
+      "human_aware_triage_vs_triage_pct": {
+        "point": 0.7791922149,
+        "ci": {
+          "low": -12.269646,
+          "high": 6.420010032
+        }
+      },
+      "ai_only_at_accept_threshold_vs_ai_only_per_10k": {
+        "point": -66.44295302,
+        "ci": {
+          "low": -142.8294692,
+          "high": 90.90909091
+        }
+      }
+    },
+    "0.03": {
+      "triage_vs_manual_inspection_pct": {
+        "point": 75.62128371,
+        "ci": {
+          "low": 59.48628187,
+          "high": 88.40074883
+        }
+      },
+      "triage_vs_ai_only_pct": {
+        "point": 12.38715987,
+        "ci": {
+          "low": -5.88604086,
+          "high": 37.72057715
+        }
+      },
+      "triage_vs_ai_only_at_accept_threshold_pct": {
+        "point": 3.363788636,
+        "ci": {
+          "low": -7.511434229,
+          "high": 17.12463648
+        }
+      },
+      "triage_no_harder_parts_vs_ai_only_at_accept_threshold_pct": {
+        "point": 5.949473119,
+        "ci": {
+          "low": -0.2217907558,
+          "high": 21.15690481
+        }
+      },
+      "human_aware_triage_vs_triage_pct": {
+        "point": -0.5197193779,
+        "ci": {
+          "low": -34.52804647,
+          "high": 6.88090507
+        }
+      },
+      "ai_only_at_accept_threshold_vs_ai_only_per_10k": {
+        "point": 142.5259304,
+        "ci": {
+          "low": -162.7516779,
+          "high": 661.7096299
+        }
+      },
+      "triage_see_inspectors_vs_ai_only_pct": {
+        "point": 1.083392662,
+        "ci": {
+          "low": -5.983433522,
+          "high": 19.95483901
+        }
+      },
+      "triage_siemens_workers_vs_ai_only_pct": {
+        "point": 15.88545741,
+        "ci": {
+          "low": -3.02174977,
+          "high": 46.89930353
+        }
+      },
+      "planned_cost_per_10k": {
+        "point": 318.2948097,
+        "ci": {
+          "low": 5.246876706,
+          "high": 687.2376301
+        }
+      },
+      "realized_over_planned_cost": {
+        "point": 4.201488287,
+        "ci": {
+          "low": 1.256224395,
+          "high": 328.9973788
+        }
+      }
+    },
+    "0.1": {
+      "triage_vs_manual_inspection_pct": {
+        "point": 71.44683243,
+        "ci": {
+          "low": 29.47953113,
+          "high": 86.86860369
+        }
+      },
+      "triage_vs_ai_only_pct": {
+        "point": 30.65376986,
+        "ci": {
+          "low": -18.51356049,
+          "high": 54.907209
+        }
+      },
+      "triage_vs_ai_only_at_accept_threshold_pct": {
+        "point": -13.48695296,
+        "ci": {
+          "low": -36.72566226,
+          "high": 8.522687254
+        }
+      },
+      "triage_no_harder_parts_vs_ai_only_at_accept_threshold_pct": {
+        "point": -2.145720878,
+        "ci": {
+          "low": -9.604468923,
+          "high": 22.55810306
+        }
+      },
+      "human_aware_triage_vs_triage_pct": {
+        "point": -24.40296844,
+        "ci": {
+          "low": -63.95011379,
+          "high": 18.65537956
+        }
+      },
+      "ai_only_at_accept_threshold_vs_ai_only_per_10k": {
+        "point": 1516.168395,
+        "ci": {
+          "low": -322.3993289,
+          "high": 2882.04698
+        }
+      }
+    }
+  },
+  "share_of_samples_pct": {
+    "triage_cheaper_than_ai_only": 83.0,
+    "cost_above_plan": 99.2
+  }
+}

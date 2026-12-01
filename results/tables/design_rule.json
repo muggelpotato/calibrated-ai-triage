@@ -1,0 +1,70 @@
+{
+  "rule": {
+    "ksdd2": {
+      "inspection_cost": 0.1465555556,
+      "max_inspection_cost": 0.7050491774,
+      "error_cost_at_ai_threshold": 0.9803921569,
+      "needed_advantage": 0.1494866667
+    },
+    "casting": {
+      "inspection_cost": 0.004159566021,
+      "max_inspection_cost": 2.146836993,
+      "error_cost_at_ai_threshold": 2.985241622,
+      "needed_advantage": 0.001393376667
+    }
+  },
+  "example": {
+    "probability": 0.02,
+    "thresholds": {
+      "accept": 0.004837605868,
+      "reject": 0.06195677133
+    },
+    "ai_threshold": 0.01960784314,
+    "expected_costs": {
+      "accept": 1.0,
+      "refer": 0.4266781054,
+      "reject": 0.98
+    },
+    "cheapest_action": "refer",
+    "reject_threshold_at_referred_rates": 0.04101028075
+  },
+  "stations": {
+    "typical_inspector": {
+      "rates": {
+        "hit": 0.6203316107,
+        "false_reject": 0.035369307
+      },
+      "referred_by_triage": {
+        "images": 19,
+        "defective": 2
+      },
+      "saving_if_designed_for_rates_pct": 11.48276315
+    },
+    "see_inspectors": {
+      "rates": {
+        "hit": 0.7947944253,
+        "false_reject": 0.35
+      },
+      "referred_by_triage": {
+        "images": 7,
+        "defective": 0
+      },
+      "saving_if_designed_for_rates_pct": 1.078495794
+    },
+    "siemens_workers": {
+      "rates": {
+        "hit": 0.82,
+        "false_reject": 0.048
+      },
+      "referred_by_triage": {
+        "images": 23,
+        "defective": 3
+      },
+      "saving_if_designed_for_rates_pct": 15.88545741
+    }
+  },
+  "saving_map": {
+    "min_saving_above_rule_pct": -0.9995529648,
+    "max_referred_below_rule_pct": 0.0
+  }
+}

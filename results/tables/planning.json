@@ -1,0 +1,192 @@
+{
+  "by_prevalence": {
+    "0.01": {
+      "planned": {
+        "cost_per_10k": 167.6005057,
+        "zone_costs_per_10k": {
+          "accept": 68.41312812,
+          "refer": 81.10351892,
+          "reject": 18.08385863
+        },
+        "accepted_escapes_per_10k": 1.368262562
+      },
+      "realized": {
+        "cost_per_10k": 535.8432607,
+        "zone_costs_per_10k": {
+          "accept": 454.5454545,
+          "refer": 48.07632967,
+          "reject": 33.22147651
+        },
+        "accepted_escapes_per_10k": 9.090909091
+      }
+    },
+    "0.03": {
+      "planned": {
+        "cost_per_10k": 318.2948097,
+        "zone_costs_per_10k": {
+          "accept": 150.7366687,
+          "refer": 74.63719193,
+          "reject": 92.92094908
+        },
+        "accepted_escapes_per_10k": 3.014733374
+      },
+      "realized": {
+        "cost_per_10k": 1337.311915,
+        "zone_costs_per_10k": {
+          "accept": 1090.909091,
+          "refer": 137.9017051,
+          "reject": 108.5011186
+        },
+        "accepted_escapes_per_10k": 21.81818182
+      }
+    },
+    "0.1": {
+      "planned": {
+        "cost_per_10k": 653.5519946,
+        "zone_costs_per_10k": {
+          "accept": 366.4504166,
+          "refer": 176.3449121,
+          "reject": 110.7566659
+        },
+        "accepted_escapes_per_10k": 7.329008333
+      },
+      "realized": {
+        "cost_per_10k": 2703.191363,
+        "zone_costs_per_10k": {
+          "accept": 1818.181818,
+          "refer": 754.1370614,
+          "reject": 130.8724832
+        },
+        "accepted_escapes_per_10k": 36.36363636
+      }
+    }
+  },
+  "grid": [
+    {
+      "reaction": 0.0,
+      "skill_factor": 0.5,
+      "cost_over_plan": 4.757424893,
+      "plan_rise_pct": 36.38583213,
+      "cost_over_adapted_plan": 3.488210482
+    },
+    {
+      "reaction": 0.0,
+      "skill_factor": 0.7,
+      "cost_over_plan": 4.503481202,
+      "plan_rise_pct": 20.89617849,
+      "cost_over_adapted_plan": 3.725081519
+    },
+    {
+      "reaction": 0.0,
+      "skill_factor": 0.85,
+      "cost_over_plan": 4.317430143,
+      "plan_rise_pct": 9.547731725,
+      "cost_over_adapted_plan": 3.941140611
+    },
+    {
+      "reaction": 0.0,
+      "skill_factor": 1.0,
+      "cost_over_plan": 4.16090074,
+      "plan_rise_pct": 0.0,
+      "cost_over_adapted_plan": 4.16090074
+    },
+    {
+      "reaction": 0.35,
+      "skill_factor": 0.5,
+      "cost_over_plan": 4.503510238,
+      "plan_rise_pct": 24.97003118,
+      "cost_over_adapted_plan": 3.603672173
+    },
+    {
+      "reaction": 0.35,
+      "skill_factor": 0.7,
+      "cost_over_plan": 4.338387406,
+      "plan_rise_pct": 15.25117613,
+      "cost_over_adapted_plan": 3.764289053
+    },
+    {
+      "reaction": 0.35,
+      "skill_factor": 0.85,
+      "cost_over_plan": 4.213131145,
+      "plan_rise_pct": 7.643303733,
+      "cost_over_adapted_plan": 3.913974208
+    },
+    {
+      "reaction": 0.35,
+      "skill_factor": 1.0,
+      "cost_over_plan": 4.104549544,
+      "plan_rise_pct": 0.8670284534,
+      "cost_over_adapted_plan": 4.069267834
+    },
+    {
+      "reaction": 0.7,
+      "skill_factor": 0.5,
+      "cost_over_plan": 4.487608457,
+      "plan_rise_pct": 25.93833581,
+      "cost_over_adapted_plan": 3.563337905
+    },
+    {
+      "reaction": 0.7,
+      "skill_factor": 0.7,
+      "cost_over_plan": 4.327348671,
+      "plan_rise_pct": 16.84370332,
+      "cost_over_adapted_plan": 3.703536046
+    },
+    {
+      "reaction": 0.7,
+      "skill_factor": 0.85,
+      "cost_over_plan": 4.201488287,
+      "plan_rise_pct": 9.238787087,
+      "cost_over_adapted_plan": 3.84615062
+    },
+    {
+      "reaction": 0.7,
+      "skill_factor": 1.0,
+      "cost_over_plan": 4.089069526,
+      "plan_rise_pct": 2.067681774,
+      "cost_over_adapted_plan": 4.006233369
+    },
+    {
+      "reaction": 1.0,
+      "skill_factor": 0.5,
+      "cost_over_plan": 4.469873867,
+      "plan_rise_pct": 26.56351955,
+      "cost_over_adapted_plan": 3.531723741
+    },
+    {
+      "reaction": 1.0,
+      "skill_factor": 0.7,
+      "cost_over_plan": 4.314595095,
+      "plan_rise_pct": 18.1375727,
+      "cost_over_adapted_plan": 3.652178554
+    },
+    {
+      "reaction": 1.0,
+      "skill_factor": 0.85,
+      "cost_over_plan": 4.188970295,
+      "plan_rise_pct": 10.68302081,
+      "cost_over_adapted_plan": 3.784654832
+    },
+    {
+      "reaction": 1.0,
+      "skill_factor": 1.0,
+      "cost_over_plan": 4.07384735,
+      "plan_rise_pct": 3.301611657,
+      "cost_over_adapted_plan": 3.943643555
+    }
+  ],
+  "grid_ranges": {
+    "cost_over_plan": {
+      "min": 4.07384735,
+      "max": 4.757424893
+    },
+    "plan_rise_pct": {
+      "min": 0.0,
+      "max": 36.38583213
+    },
+    "cost_over_adapted_plan": {
+      "min": 3.488210482,
+      "max": 4.16090074
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "0.01": {
+    "referred_pct": {
+      "triage": 1.448688225,
+      "human_aware_triage": 1.227211714
+    },
+    "escapes_per_10k": {
+      "triage": 9.591855804,
+      "human_aware_triage": 9.574894277
+    },
+    "human_aware_band_defect_share_pct": {
+      "predicted": 2.532646887,
+      "realized": 0.7407775679
+    },
+    "human_aware_saving_after_refit_pct": 0.0
+  },
+  "0.03": {
+    "referred_pct": {
+      "triage": 1.89906447,
+      "human_aware_triage": 1.465059996
+    },
+    "escapes_per_10k": {
+      "triage": 23.88910031,
+      "human_aware_triage": 23.73423977
+    },
+    "human_aware_band_defect_share_pct": {
+      "predicted": 1.47735631,
+      "realized": 3.723086747
+    },
+    "human_aware_saving_after_refit_pct": 0.0
+  },
+  "0.1": {
+    "referred_pct": {
+      "triage": 4.874313606,
+      "human_aware_triage": 2.880414887
+    },
+    "escapes_per_10k": {
+      "triage": 49.31730586,
+      "human_aware_triage": 62.75419845
+    },
+    "human_aware_band_defect_share_pct": {
+      "predicted": 2.093800638,
+      "realized": 12.62444397
+    },
+    "human_aware_saving_after_refit_pct": 0.0
+  }
+}

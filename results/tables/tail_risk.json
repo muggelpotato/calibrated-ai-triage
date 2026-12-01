@@ -1,0 +1,138 @@
+{
+  "accept_threshold": 0.004837605868,
+  "bins": [
+    {
+      "low": 0.0,
+      "high": 0.001,
+      "images": 826,
+      "defective": 4,
+      "predicted": 0.0002213282182,
+      "observed": 0.001221663622,
+      "observed_ci": {
+        "low": 0.0003323684054,
+        "high": 0.00313382555
+      }
+    },
+    {
+      "low": 0.001,
+      "high": 0.003,
+      "images": 37,
+      "defective": 2,
+      "predicted": 0.001599489537,
+      "observed": 0.01415998353,
+      "observed_ci": {
+        "low": 0.001670905698,
+        "high": 0.05294664426
+      }
+    },
+    {
+      "low": 0.003,
+      "high": 0.004837605868,
+      "images": 12,
+      "defective": 2,
+      "predicted": 0.003704964171,
+      "observed": 0.04786550543,
+      "observed_ci": {
+        "low": 0.005327185374,
+        "high": 0.1908736207
+      }
+    },
+    {
+      "low": 0.004837605868,
+      "high": 0.01,
+      "images": 8,
+      "defective": 1,
+      "predicted": 0.007916262145,
+      "observed": 0.03466370263,
+      "observed_ci": {
+        "low": 0.0007961079826,
+        "high": 0.218447764
+      }
+    },
+    {
+      "low": 0.01,
+      "high": 0.03,
+      "images": 8,
+      "defective": 1,
+      "predicted": 0.01576267854,
+      "observed": 0.03466370263,
+      "observed_ci": {
+        "low": 0.0007961079826,
+        "high": 0.218447764
+      }
+    },
+    {
+      "low": 0.03,
+      "high": 0.1,
+      "images": 8,
+      "defective": 1,
+      "predicted": 0.0634037628,
+      "observed": 0.03466370263,
+      "observed_ci": {
+        "low": 0.0007961079826,
+        "high": 0.218447764
+      }
+    },
+    {
+      "low": 0.1,
+      "high": 0.3,
+      "images": 7,
+      "defective": 3,
+      "predicted": 0.1518003988,
+      "observed": 0.1586168829,
+      "observed_ci": {
+        "low": 0.02687306352,
+        "high": 0.5270390705
+      }
+    },
+    {
+      "low": 0.3,
+      "high": 1.0,
+      "images": 98,
+      "defective": 96,
+      "predicted": 0.9766541683,
+      "observed": 0.9234609701,
+      "observed_ci": {
+        "low": 0.7647245471,
+        "high": 0.9902014661
+      }
+    }
+  ],
+  "accepted_parts": {
+    "images": 875,
+    "defective": 8,
+    "predicted": 0.0003197344879,
+    "observed": 0.002313977498,
+    "observed_ci": {
+      "low": 0.0009971439599,
+      "high": 0.004569534836
+    },
+    "underestimation": {
+      "point": 7.237184558,
+      "ci": {
+        "low": 3.118662508,
+        "high": 14.29165451
+      }
+    }
+  },
+  "accepted_validation_images": {
+    "images": 405,
+    "defective": 0
+  },
+  "escape_bound_if_none_accepted_per_10k": 8.059929002,
+  "robustness": {
+    "ensemble_underestimation": {
+      "platt": 7.237184558,
+      "temperature": 7.472923594,
+      "beta": 7.129181838
+    },
+    "single_networks": {
+      "combinations": 15,
+      "underestimation": {
+        "min": 1.515499109,
+        "max": 19.61459385
+      },
+      "intervals_including_1": 3
+    }
+  }
+}

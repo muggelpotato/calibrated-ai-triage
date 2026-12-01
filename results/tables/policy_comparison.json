@@ -1,0 +1,916 @@
+{
+  "policies": {
+    "ksdd2": {
+      "0.01": {
+        "manual_inspection": {
+          "cost_per_10k": 3403.881937,
+          "escapes_per_10k": 35.31178253,
+          "false_rejects_per_10k": 172.7372548,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.6468821747,
+            "false_reject": 0.01744820756
+          },
+          "referred_prevalence_pct": 1.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1004,
+              "defective": 110
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 565.2837096,
+          "escapes_per_10k": 9.090909091,
+          "false_rejects_per_10k": 110.738255,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 894,
+              "defective": 10
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 110,
+              "defective": 100
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 631.7266626,
+          "escapes_per_10k": 9.090909091,
+          "false_rejects_per_10k": 177.1812081,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.005067857625,
+            "reject": 0.005067857625
+          },
+          "zones": {
+            "accept": {
+              "images": 888,
+              "defective": 10
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 116,
+              "defective": 100
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 531.6680118,
+          "escapes_per_10k": 9.574894277,
+          "false_rejects_per_10k": 34.93782842,
+          "referred_per_10k": 122.7211714,
+          "inspector_hours_per_10k": 0.6817842858,
+          "inspector_rates": {
+            "hit": 0.4676162948,
+            "false_reject": 0.01409016171
+          },
+          "referred_prevalence_pct": 0.7407775679,
+          "thresholds": {
+            "accept": 0.008414074767,
+            "reject": 0.05700563955
+          },
+          "zones": {
+            "accept": {
+              "images": 890,
+              "defective": 10
+            },
+            "refer": {
+              "images": 12,
+              "defective": 1
+            },
+            "reject": {
+              "images": 102,
+              "defective": 99
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 535.8432607,
+          "escapes_per_10k": 9.591855804,
+          "false_rejects_per_10k": 35.01913979,
+          "referred_per_10k": 144.8688225,
+          "inspector_hours_per_10k": 0.8048267914,
+          "inspector_rates": {
+            "hit": 0.448958616,
+            "false_reject": 0.01248726473
+          },
+          "referred_prevalence_pct": 0.6275269542,
+          "thresholds": {
+            "accept": 0.005067857625,
+            "reject": 0.04485332998
+          },
+          "zones": {
+            "accept": {
+              "images": 888,
+              "defective": 10
+            },
+            "refer": {
+              "images": 14,
+              "defective": 1
+            },
+            "reject": {
+              "images": 102,
+              "defective": 99
+            }
+          }
+        }
+      },
+      "0.03": {
+        "manual_inspection": {
+          "cost_per_10k": 5485.571507,
+          "escapes_per_10k": 73.34561391,
+          "false_rejects_per_10k": 352.7352559,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.7555146203,
+            "false_reject": 0.03636445937
+          },
+          "referred_prevalence_pct": 3.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1004,
+              "defective": 110
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 1526.388041,
+          "escapes_per_10k": 27.27272727,
+          "false_rejects_per_10k": 162.7516779,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 889,
+              "defective": 10
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 115,
+              "defective": 100
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 1383.862111,
+          "escapes_per_10k": 21.81818182,
+          "false_rejects_per_10k": 292.9530201,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.004837605868,
+            "reject": 0.004837605868
+          },
+          "zones": {
+            "accept": {
+              "images": 875,
+              "defective": 8
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 129,
+              "defective": 102
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 1344.262184,
+          "escapes_per_10k": 23.73423977,
+          "false_rejects_per_10k": 136.0789271,
+          "referred_per_10k": 146.5059996,
+          "inspector_hours_per_10k": 0.81392222,
+          "inspector_rates": {
+            "hit": 0.6487227089,
+            "false_reject": 0.04166979279
+          },
+          "referred_prevalence_pct": 3.723086747,
+          "thresholds": {
+            "accept": 0.006695986621,
+            "reject": 0.04071334319
+          },
+          "zones": {
+            "accept": {
+              "images": 877,
+              "defective": 8
+            },
+            "refer": {
+              "images": 15,
+              "defective": 2
+            },
+            "reject": {
+              "images": 112,
+              "defective": 100
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 1337.311915,
+          "escapes_per_10k": 23.88910031,
+          "false_rejects_per_10k": 115.0250545,
+          "referred_per_10k": 189.906447,
+          "inspector_hours_per_10k": 1.055035817,
+          "inspector_rates": {
+            "hit": 0.6203316107,
+            "false_reject": 0.035369307
+          },
+          "referred_prevalence_pct": 2.872227636,
+          "thresholds": {
+            "accept": 0.004837605868,
+            "reject": 0.06195677133
+          },
+          "zones": {
+            "accept": {
+              "images": 875,
+              "defective": 8
+            },
+            "refer": {
+              "images": 19,
+              "defective": 2
+            },
+            "reject": {
+              "images": 110,
+              "defective": 100
+            }
+          }
+        }
+      },
+      "0.1": {
+        "manual_inspection": {
+          "cost_per_10k": 9467.220602,
+          "escapes_per_10k": 146.40452,
+          "false_rejects_per_10k": 681.4390472,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.85359548,
+            "false_reject": 0.07571544968
+          },
+          "referred_prevalence_pct": 10.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1004,
+              "defective": 110
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 3898.108603,
+          "escapes_per_10k": 72.72727273,
+          "false_rejects_per_10k": 261.7449664,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 876,
+              "defective": 8
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 128,
+              "defective": 102
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 2381.940207,
+          "escapes_per_10k": 36.36363636,
+          "false_rejects_per_10k": 563.7583893,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.00519865421,
+            "reject": 0.00519865421
+          },
+          "zones": {
+            "accept": {
+              "images": 842,
+              "defective": 4
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 162,
+              "defective": 106
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 3362.850298,
+          "escapes_per_10k": 62.75419845,
+          "false_rejects_per_10k": 182.926295,
+          "referred_per_10k": 288.0414887,
+          "inspector_hours_per_10k": 1.600230493,
+          "inspector_rates": {
+            "hit": 0.7742595426,
+            "false_reject": 0.08682714564
+          },
+          "referred_prevalence_pct": 12.62444397,
+          "thresholds": {
+            "accept": 0.007910429586,
+            "reject": 0.0487351293
+          },
+          "zones": {
+            "accept": {
+              "images": 859,
+              "defective": 6
+            },
+            "refer": {
+              "images": 29,
+              "defective": 4
+            },
+            "reject": {
+              "images": 116,
+              "defective": 100
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 2703.191363,
+          "escapes_per_10k": 49.31730586,
+          "false_rejects_per_10k": 165.8902961,
+          "referred_per_10k": 487.4313606,
+          "inspector_hours_per_10k": 2.707952003,
+          "inspector_rates": {
+            "hit": 0.7625160593,
+            "false_reject": 0.08089386237
+          },
+          "referred_prevalence_pct": 11.19038678,
+          "thresholds": {
+            "accept": 0.00519865421,
+            "reject": 0.09433294919
+          },
+          "zones": {
+            "accept": {
+              "images": 842,
+              "defective": 4
+            },
+            "refer": {
+              "images": 49,
+              "defective": 6
+            },
+            "reject": {
+              "images": 113,
+              "defective": 100
+            }
+          }
+        }
+      }
+    },
+    "casting": {
+      "0.01": {
+        "manual_inspection": {
+          "cost_per_10k": 5943.695703,
+          "escapes_per_10k": 35.31178253,
+          "false_rejects_per_10k": 172.7372548,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.6468821747,
+            "false_reject": 0.01744820756
+          },
+          "referred_prevalence_pct": 1.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1300,
+              "defective": 781
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 19.49389536,
+          "escapes_per_10k": 0.1280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 19.49389536,
+          "escapes_per_10k": 0.1280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.0005813769451,
+            "reject": 0.0005813769451
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 19.49389536,
+          "escapes_per_10k": 0.1280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.4359427451,
+            "reject": 0.4359427451
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 19.49389536,
+          "escapes_per_10k": 0.1280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.0005813769451,
+            "reject": 0.05264311691
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        }
+      },
+      "0.03": {
+        "manual_inspection": {
+          "cost_per_10k": 12282.32898,
+          "escapes_per_10k": 73.34561391,
+          "false_rejects_per_10k": 352.7352559,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.7555146203,
+            "false_reject": 0.03636445937
+          },
+          "referred_prevalence_pct": 3.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1300,
+              "defective": 781
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 58.48168607,
+          "escapes_per_10k": 0.3841229193,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 58.48168607,
+          "escapes_per_10k": 0.3841229193,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.0009978424749,
+            "reject": 0.0009978424749
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 58.48168607,
+          "escapes_per_10k": 0.3841229193,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.4771132859,
+            "reject": 0.4771132859
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 58.48168607,
+          "escapes_per_10k": 0.3841229193,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.0009978424749,
+            "reject": 0.07296606395
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        }
+      },
+      "0.1": {
+        "manual_inspection": {
+          "cost_per_10k": 24406.23727,
+          "escapes_per_10k": 146.40452,
+          "false_rejects_per_10k": 681.4390472,
+          "referred_per_10k": 10000.0,
+          "inspector_hours_per_10k": 55.55555556,
+          "inspector_rates": {
+            "hit": 0.85359548,
+            "false_reject": 0.07571544968
+          },
+          "referred_prevalence_pct": 10.0,
+          "thresholds": {
+            "accept": null,
+            "reject": null
+          },
+          "zones": {
+            "accept": {
+              "images": 0,
+              "defective": 0
+            },
+            "refer": {
+              "images": 1300,
+              "defective": 781
+            },
+            "reject": {
+              "images": 0,
+              "defective": 0
+            }
+          }
+        },
+        "ai_only": {
+          "cost_per_10k": 194.9389536,
+          "escapes_per_10k": 1.280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.01960784314,
+            "reject": 0.01960784314
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "ai_only_at_accept_threshold": {
+          "cost_per_10k": 194.9389536,
+          "escapes_per_10k": 1.280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.001802844646,
+            "reject": 0.001802844646
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "human_aware_triage": {
+          "cost_per_10k": 194.9389536,
+          "escapes_per_10k": 1.280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.4934483679,
+            "reject": 0.4934483679
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        },
+        "triage": {
+          "cost_per_10k": 194.9389536,
+          "escapes_per_10k": 1.280409731,
+          "false_rejects_per_10k": 0.0,
+          "referred_per_10k": 0.0,
+          "inspector_hours_per_10k": 0.0,
+          "inspector_rates": null,
+          "referred_prevalence_pct": null,
+          "thresholds": {
+            "accept": 0.001802844646,
+            "reject": 0.1119433942
+          },
+          "zones": {
+            "accept": {
+              "images": 520,
+              "defective": 1
+            },
+            "refer": {
+              "images": 0,
+              "defective": 0
+            },
+            "reject": {
+              "images": 780,
+              "defective": 780
+            }
+          }
+        }
+      }
+    }
+  },
+  "saving_shares_pct": {
+    "0.01": {
+      "ai_only_at_accept_threshold": {
+        "escapes": -26.12270231,
+        "false_rejects": 148.2655658,
+        "inspections": -22.14286346
+      }
+    },
+    "0.03": {
+      "manual_inspection": {
+        "escapes": 59.61116042,
+        "false_rejects": 5.730359832,
+        "inspections": 34.65847975
+      },
+      "ai_only": {
+        "escapes": 89.47790034,
+        "false_rejects": 25.24201449,
+        "inspections": -14.71991483
+      }
+    }
+  },
+  "ai_only_tuned_on_validation_images": {
+    "0.01": {
+      "threshold": 0.02512864609,
+      "cost_per_10k": 588.590604
+    },
+    "0.03": {
+      "threshold": 0.005090038115,
+      "cost_per_10k": 1383.862111
+    },
+    "0.1": {
+      "threshold": 0.01804794321,
+      "cost_per_10k": 3908.175717
+    }
+  },
+  "typical_inspector": {
+    "reference": {
+      "hit": 0.8,
+      "false_reject": 0.05
+    },
+    "all_parts": {
+      "hit": 0.7555146203,
+      "false_reject": 0.03636445937
+    },
+    "referred_parts": {
+      "hit": 0.6203316107,
+      "false_reject": 0.035369307
+    },
+    "hit_drop_from_harder_parts_pct": 97.05494494
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "check_of_accepted_parts": {
+    "target_power_pct": 80.0,
+    "observed_rate": {
+      "parts": 1849,
+      "alarm_at_defects": 3,
+      "power_pct": 80.02731977,
+      "false_alarm_pct": 2.223204351
+    },
+    "lower_bound_of_rate": {
+      "parts": 9100,
+      "alarm_at_defects": 7,
+      "power_pct": 80.00140689,
+      "false_alarm_pct": 2.913192388
+    }
+  },
+  "payback_months": {
+    "triage": 11.27004209,
+    "ai_only": 11.02978723,
+    "triage_at_fastest_inspection": 26.20485382
+  },
+  "max_investment_for_triage": 191658.5566,
+  "full_time_inspectors": {
+    "manual_inspection": 1.77154195,
+    "triage": 0.03364272375
+  }
+}
